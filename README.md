@@ -16,6 +16,7 @@ LeetCode-Journey
 | [0136-single-number](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0219-contains-duplicate-ii) |
+| [0283-move-zeroes](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0283-move-zeroes) |
 | [0447-number-of-boomerangs](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0447-number-of-boomerangs) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0463-island-perimeter](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0463-island-perimeter) |
@@ -39,6 +40,7 @@ LeetCode-Journey
 | [0027-remove-element](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0125-valid-palindrome) |
+| [0283-move-zeroes](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0283-move-zeroes) |
 | [0541-reverse-string-ii](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0541-reverse-string-ii) |
 | [0647-palindromic-substrings](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0647-palindromic-substrings) |
 | [3794-reverse-string-prefix](https://github.com/rohit29032005/LeetCode-Journey/tree/master/3794-reverse-string-prefix) |
