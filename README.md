@@ -51,6 +51,7 @@ LeetCode-Journey
 | [0018-4sum](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0242-valid-anagram) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/rohit29032005/LeetCode-Journey/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 ## Hash Table
 |  |
@@ -58,6 +59,7 @@ LeetCode-Journey
 | [0013-roman-to-integer](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0219-contains-duplicate-ii) |
+| [0242-valid-anagram](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0424-longest-repeating-character-replacement) |
 | [0447-number-of-boomerangs](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0447-number-of-boomerangs) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -71,6 +73,7 @@ LeetCode-Journey
 | ------- |
 | [0013-roman-to-integer](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0424-longest-repeating-character-replacement) |
 | [0541-reverse-string-ii](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0541-reverse-string-ii) |
 | [0647-palindromic-substrings](https://github.com/rohit29032005/LeetCode-Journey/tree/master/0647-palindromic-substrings) |
